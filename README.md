@@ -117,10 +117,6 @@ CoinGecko onchain data is the core of the product: token prices and pooled value
 
 Exit Check reads a wallet's real onchain token balances (SPL and Token-2022) from Solana mainnet RPC, and every liquidity number comes from Solana DEX pools (Raydium, Orca, Meteora, PumpSwap, Pump.fun and others).
 
-## Track fit
-
-Recommended: **Trading and Financial Markets.** That track asks for "risk dashboards" and tools that help traders "manage positions", and its judging lens is "are the numbers right, and is the risk handled?", which is exactly what Exit Check does. Alternative: **Consumer Apps** (wallet companion, plain-language answer). AI Agents is a weaker fit unless an autonomous agent is added on top.
-
 ## Built during the hackathon
 
 Everything in this repo was written from scratch in December 2026 for Long Tail.
