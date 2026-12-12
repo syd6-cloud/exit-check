@@ -1,0 +1,33 @@
+EXIT CHECK  wallet ARL8jqAyxKQaa79c2wikahmzfNNURRQTebiQXtXsX6QR
+checked 2026-12-12 02:08:44 UTC | 25 tokens held | 11 long-tail positions analysed
+Quoted value $14,151 | Realistic exit $11,483 | Exit gap 18.9%
+----------------------------------------------------------------------------------------------------
+RISK     TOKEN              QUOTED     EXIT NOW     GAP    LIQUIDITY  POOLS
+HIGH     TWO               $14,119      $11,452   18.9%      $61,289  pumpswap $87,367, meteora $78,433, pump-fun $21,000 +2
+MEDIUM   THESIS             $30.46       $29.62    2.8%       $2,323  pump-fun $2,346
+         ! Very thin: only $2,323 total liquidity
+LOW      Fraggle             $1.28        $1.28    0.3%       $2,748  pumpswap $3,722, meteora $557
+         ! Very thin: only $2,748 total liquidity
+SUSPECT  baton              $8,306           ~0     n/a        $1.18  excluded from totals
+         ! Pool data looks spoofed: pools report $564,585,311 but only $1.18 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  baton              $1,807           ~0     n/a        $0.00  excluded from totals
+         ! Pool data looks spoofed: pools report $31,770,698 but only $0.00 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  PUMP                $7.33           ~0     n/a        $0.01  excluded from totals
+         ! Pool data looks spoofed: pools report $152,882 but only $0.01 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  mankin              $3.60           ~0     n/a        $1.19  excluded from totals
+         ! Pool data looks spoofed: pools report $116,280,390 but only $1.19 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  EMEMENOTE           $2.42           ~0     n/a        $1.21  excluded from totals
+         ! Pool data looks spoofed: pools report $19,170,153 but only $1.21 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  MEMENOTE            $1.90           ~0     n/a        $0.78  excluded from totals
+         ! Pool data looks spoofed: pools report $19,586,539 but only $0.78 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  FRANK               $1.46           ~0     n/a        $0.44  excluded from totals
+         ! Pool data looks spoofed: pools report $25,157,700 but only $0.44 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  USDT                $1.13           ~0     n/a        $0.17  excluded from totals
+         ! Pool data looks spoofed: pools report $4,351,357 but only $0.17 of this token is in them. Likely spam; treat as unsellable
+----------------------------------------------------------------------------------------------------
+note: 8 tokens look like spam with spoofed pools (shown as SUSPECT, excluded from totals)
+note: skipped majors/stables: USDC
+note: skipped 1 deep-liquidity tokens
+note: 12 dust positions under $1
+method: constant-product estimate across the 5 deepest pools (>= $500), fee 0.25%. Estimate, not a quote.
+On-chain data provided by GeckoTerminal, powered by CoinGecko API. Wallet balances from Solana mainnet RPC.

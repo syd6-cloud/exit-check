@@ -1,0 +1,61 @@
+EXIT CHECK  wallet 9JZoiakpzxwh3xzabDrHbSr6QvBAMrdM58JW68NhAgrR
+checked 2026-12-12 02:08:44 UTC | 84 tokens held | 25 long-tail positions analysed
+Quoted value $127,616 | Realistic exit $107,668 | Exit gap 15.6%
+----------------------------------------------------------------------------------------------------
+RISK     TOKEN              QUOTED     EXIT NOW     GAP    LIQUIDITY  POOLS
+HIGH     goon               $6,520       $3,478   46.7%       $7,474  raydium-clmm $24,786, pump-fun $15,856, pump-fun $12,886 +2
+         ! Very thin: only $7,474 total liquidity
+HIGH     NEKOMI               $169         $148   12.2%       $1,628  pump-fun $2,477
+         ! Sell pressure: 61 sells vs 1 buys in 24h
+         ! Volume drying up: last day $956 vs $14,613/day before
+         ! Price down 77% over 3 days
+         ! Very thin: only $1,628 total liquidity
+HIGH     LIWO               $2,609       $1,788   31.5%       $6,393  pumpswap $11,425
+         ! Volume drying up: last day $403 vs $3,964/day before
+         ! Very thin: only $6,393 total liquidity
+HIGH     MICHI             $24,292      $18,479   23.9%      $77,837  pumpswap $100,913, raydium-clmm $21,414, raydium $19,720 +2
+         ! Sell pressure: 29 sells vs 14 buys in 24h
+         ! Volume drying up: last day $328 vs $5,915/day before
+HIGH     Jotchua           $23,404      $20,086   14.2%     $153,262  pumpswap $217,686, meteora $28,665, orca $17,502 +2
+         ! Volume drying up: last day $14,320 vs $45,151/day before
+HIGH     nub               $24,978      $21,530   13.8%     $158,434  pumpswap $291,690, orca $20,792, meteora $3,701 +2
+HIGH     moonkey            $1,665       $1,474   11.4%      $13,162  pumpswap $24,008, pump-fun $1,517, stonkfun $1,429 +2
+MEDIUM   Aiden              $64.94       $63.85    1.7%       $4,415  pumpswap $6,646, meteora $2,495, meteora $1,044
+         ! Volume drying up: last day $403 vs $1,422/day before
+         ! Very thin: only $4,415 total liquidity
+MEDIUM   Pistacio           $1,102       $1,041    5.6%      $19,449  pumpswap $36,402, pump-fun $9,046, meteora $5,912 +2
+         ! Volume drying up: last day $32,056 vs $174,010/day before
+MEDIUM   GMICHI               $415         $397    4.3%       $9,684  raydium $19,720
+         ! Very thin: only $9,684 total liquidity
+MEDIUM   ENTROPY              $306         $294    4.0%       $7,773  pumpswap $10,536, meteora $6,965, pump-fun $2,271 +2
+         ! Very thin: only $7,773 total liquidity
+MEDIUM   bunbun             $88.93       $85.45    3.9%       $2,331  pumpswap $3,748, meteora $930
+         ! Very thin: only $2,331 total liquidity
+MEDIUM   ruck               $57.80       $56.45    2.3%       $3,842  pumpswap $5,368
+         ! Very thin: only $3,842 total liquidity
+MEDIUM   BITCAT             $73.02       $71.49    2.1%       $3,853  raydium $7,316, meteora $1,924, meteora $1,072 +1
+         ! Very thin: only $3,853 total liquidity
+MEDIUM   TripleT           $16,755      $15,163    9.5%     $163,518  pumpswap $257,094, meteora $40,337, orca $16,384 +2
+MEDIUM   PsyopAnime         $6,650       $6,095    8.3%      $79,279  pumpswap $117,117, raydium-clmm $9,784, meteora $9,601 +2
+MEDIUM   mini              $10,060       $9,386    6.7%     $209,648  raydium $187,932, meteora $40,427, orca $28,879 +2
+MEDIUM   PENGUIN            $6,693       $6,352    5.1%     $130,818  pumpswap $127,672, raydium-clmm $97,054, orca $47,556 +2
+MEDIUM   CATCOIN              $370         $357    3.5%      $11,665  pumpswap $12,585, raydium-clmm $4,828, meteora $2,338 +2
+LOW      AUTISM               $101       $99.58    1.7%       $8,327  pumpswap $9,604, meteora-damm-v2 $1,294, meteora-damm-v2 $981 +2
+         ! Very thin: only $8,327 total liquidity
+LOW      trol                $0.02        $0.02    0.3%       $1,727  pumpswap $3,347
+         ! Very thin: only $1,727 total liquidity
+LOW      testicle           $1,206       $1,188    1.5%     $158,868  pumpswap $56,653, meteora-damm-v2 $41,437, meteora $30,332 +2
+LOW      HIMS               $35.80       $35.70    0.3%     $112,695  stonkfun $118,314, orca $55,431, raydium-clmm $26,327 +2
+SUSPECT  AI                $29,990           ~0     n/a        $0.42  excluded from totals
+         ! Pool data looks spoofed: pools report $1,755,281 but only $0.42 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  00                $26,640           ~0     n/a        $0.84  excluded from totals
+         ! Pool data looks spoofed: pools report $1,809,683 but only $0.84 of this token is in them. Likely spam; treat as unsellable
+----------------------------------------------------------------------------------------------------
+note: 2 tokens look like spam with spoofed pools (shown as SUSPECT, excluded from totals)
+note: skipped majors/stables: USDC
+note: skipped 1 deep-liquidity tokens
+note: 23 tokens with no market found (no price and no pool above the minimum, often spam airdrops)
+note: 28 dust positions under $1
+note: 6 smaller positions not analysed (raise --max)
+method: constant-product estimate across the 5 deepest pools (>= $500), fee 0.25%. Estimate, not a quote.
+On-chain data provided by GeckoTerminal, powered by CoinGecko API. Wallet balances from Solana mainnet RPC.

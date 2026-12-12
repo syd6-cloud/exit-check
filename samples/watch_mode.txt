@@ -1,0 +1,54 @@
+EXIT CHECK  wallet ARL8jqAyxKQaa79c2wikahmzfNNURRQTebiQXtXsX6QR
+checked 2026-12-12 02:19:28 UTC | 25 tokens held | 3 long-tail positions analysed
+Quoted value $14,013 | Realistic exit $11,345 | Exit gap 19.0%
+----------------------------------------------------------------------------------------------------
+RISK     TOKEN              QUOTED     EXIT NOW     GAP    LIQUIDITY  POOLS
+HIGH     TWO               $14,013      $11,345   19.0%      $60,241  pumpswap $88,148, meteora $77,042, pump-fun $21,000 +2
+SUSPECT  baton              $8,306           ~0     n/a        $1.18  excluded from totals
+         ! Pool data looks spoofed: pools report $564,585,311 but only $1.18 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  baton              $1,807           ~0     n/a        $0.00  excluded from totals
+         ! Pool data looks spoofed: pools report $31,770,698 but only $0.00 of this token is in them. Likely spam; treat as unsellable
+----------------------------------------------------------------------------------------------------
+note: 2 tokens look like spam with spoofed pools (shown as SUSPECT, excluded from totals)
+note: skipped majors/stables: USDC
+note: skipped 1 deep-liquidity tokens
+note: 12 dust positions under $1
+note: 8 smaller positions not analysed (raise --max)
+method: constant-product estimate across the 5 deepest pools (>= $500), fee 0.25%. Estimate, not a quote.
+On-chain data provided by GeckoTerminal, powered by CoinGecko API. Wallet balances from Solana mainnet RPC.
+EXIT CHECK  wallet ARL8jqAyxKQaa79c2wikahmzfNNURRQTebiQXtXsX6QR
+checked 2026-12-12 02:20:02 UTC | 25 tokens held | 3 long-tail positions analysed
+Quoted value $14,079 | Realistic exit $11,389 | Exit gap 19.1%
+----------------------------------------------------------------------------------------------------
+RISK     TOKEN              QUOTED     EXIT NOW     GAP    LIQUIDITY  POOLS
+HIGH     TWO               $14,079      $11,389   19.1%      $60,241  pumpswap $87,341, meteora $77,042, pump-fun $21,000 +2
+SUSPECT  baton              $8,306           ~0     n/a        $1.18  excluded from totals
+         ! Pool data looks spoofed: pools report $564,585,311 but only $1.18 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  baton              $1,807           ~0     n/a        $0.00  excluded from totals
+         ! Pool data looks spoofed: pools report $31,770,698 but only $0.00 of this token is in them. Likely spam; treat as unsellable
+----------------------------------------------------------------------------------------------------
+note: 2 tokens look like spam with spoofed pools (shown as SUSPECT, excluded from totals)
+note: skipped majors/stables: USDC
+note: skipped 1 deep-liquidity tokens
+note: 12 dust positions under $1
+note: 8 smaller positions not analysed (raise --max)
+method: constant-product estimate across the 5 deepest pools (>= $500), fee 0.25%. Estimate, not a quote.
+On-chain data provided by GeckoTerminal, powered by CoinGecko API. Wallet balances from Solana mainnet RPC.
+EXIT CHECK  wallet ARL8jqAyxKQaa79c2wikahmzfNNURRQTebiQXtXsX6QR
+checked 2026-12-12 02:20:36 UTC | 25 tokens held | 3 long-tail positions analysed
+Quoted value $14,079 | Realistic exit $11,389 | Exit gap 19.1%
+----------------------------------------------------------------------------------------------------
+RISK     TOKEN              QUOTED     EXIT NOW     GAP    LIQUIDITY  POOLS
+HIGH     TWO               $14,079      $11,389   19.1%      $60,241  pumpswap $87,575, meteora $77,042, pump-fun $21,000 +2
+SUSPECT  baton              $8,306           ~0     n/a        $1.18  excluded from totals
+         ! Pool data looks spoofed: pools report $564,585,311 but only $1.18 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  baton              $1,807           ~0     n/a        $0.00  excluded from totals
+         ! Pool data looks spoofed: pools report $31,770,698 but only $0.00 of this token is in them. Likely spam; treat as unsellable
+----------------------------------------------------------------------------------------------------
+note: 2 tokens look like spam with spoofed pools (shown as SUSPECT, excluded from totals)
+note: skipped majors/stables: USDC
+note: skipped 1 deep-liquidity tokens
+note: 12 dust positions under $1
+note: 8 smaller positions not analysed (raise --max)
+method: constant-product estimate across the 5 deepest pools (>= $500), fee 0.25%. Estimate, not a quote.
+On-chain data provided by GeckoTerminal, powered by CoinGecko API. Wallet balances from Solana mainnet RPC.

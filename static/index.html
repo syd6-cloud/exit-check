@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Exit Check: can you actually sell your bag?</title>
+<style>
+:root{--bg:#0b0f14;--card:#121821;--line:#1f2a36;--txt:#e6edf3;--mut:#8b98a5;--red:#ff5d5d;--amb:#ffb547;--grn:#3ddc97;--blu:#5aa9ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.45 Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:30px;margin:0 0 4px}h1 span{color:var(--red)}.sub{color:var(--mut);margin:0 0 22px}
+form{display:flex;gap:10px;flex-wrap:wrap}input{flex:1;min-width:280px;padding:13px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--txt);font-size:15px}
+button{padding:13px 20px;border:0;border-radius:10px;background:var(--blu);color:#04111f;font-weight:700;cursor:pointer}button:disabled{opacity:.5}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0}.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card .k{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}.card .v{font-size:26px;font-weight:700;margin-top:4px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.05em}
+td.n{text-align:right;font-variant-numeric:tabular-nums}.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:12px;font-weight:700}
+.NOEXIT,.HIGH{background:rgba(255,93,93,.15);color:var(--red)}.MEDIUM{background:rgba(255,181,71,.15);color:var(--amb)}.LOW{background:rgba(61,220,151,.12);color:var(--grn)}.UNKNOWN,.SUSPECT{background:#222;color:var(--mut)}tr.suspect td{opacity:.6}
+.sig{color:var(--amb);font-size:13px;margin-top:4px}.pools a{color:var(--blu);text-decoration:none;font-size:13px;display:block}
+.mut{color:var(--mut);font-size:13px}.err{color:var(--red);margin-top:14px}footer{margin-top:26px;color:var(--mut);font-size:13px}footer a{color:var(--blu)}
+@media(max-width:700px){.cards{grid-template-columns:1fr}.hide-sm{display:none}}
+</style></head><body><div class="wrap">
+<h1>Exit <span>Check</span></h1>
+<p class="sub">Every tool tells you what to buy. This one tells you whether you can actually sell what you hold. Paste a Solana wallet to see what your long-tail tokens would really fetch if you sold right now.</p>
+<form id="f"><input id="w" placeholder="Solana wallet address" autocomplete="off" spellcheck="false"><button id="b">Check my exit</button></form>
+<div id="status" class="mut" style="margin-top:10px"></div><div id="err" class="err"></div>
+<div id="out"></div>
+<footer>On-chain data provided by <a href="https://www.geckoterminal.com" target="_blank" rel="noopener">GeckoTerminal</a>, powered by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a>. Wallet balances read from Solana mainnet. Estimates use a constant-product model across each token's deepest pools; they are not quotes or financial advice.</footer>
+</div>
+<script>
+const $=s=>document.querySelector(s);
+const usd=x=>x==null?'':(Math.abs(x)>=100?'$'+Math.round(x).toLocaleString():'$'+x.toFixed(2));
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+async function run(w){
+  $('#err').textContent='';$('#out').innerHTML='';$('#b').disabled=true;$('#status').textContent='Reading wallet and checking pools... this takes 10 to 60 seconds.';
+  history.replaceState(null,'','?wallet='+encodeURIComponent(w));
+  try{
+    const r=await fetch('/api/check?wallet='+encodeURIComponent(w));const j=await r.json();
+    if(!r.ok) throw new Error(Array.isArray(j.detail)?'That does not look like a Solana wallet address.':(j.detail||('HTTP '+r.status)));
+    render(j);$('#status').textContent='Checked '+j.checked_at_utc+' UTC. '+j.token_accounts_with_balance+' tokens held, '+j.analysed+' long-tail positions analysed.';
+  }catch(e){$('#err').textContent=e.message;$('#status').textContent='';}
+  $('#b').disabled=false;
+}
+function render(j){
+  const t=j.totals;
+  let h='<div class="cards"><div class="card"><div class="k">Quoted value</div><div class="v">'+usd(t.quoted_usd)+'</div></div>'+
+    '<div class="card"><div class="k">Realistic exit now</div><div class="v">'+usd(t.exit_usd)+'</div></div>'+
+    '<div class="card"><div class="k">Exit gap</div><div class="v" style="color:'+(t.exit_gap_pct>=10?'var(--red)':t.exit_gap_pct>=2?'var(--amb)':'var(--grn)')+'">'+t.exit_gap_pct.toFixed(1)+'%</div></div></div>';
+  h+='<table><thead><tr><th>Risk</th><th>Token</th><th class="n">Quoted</th><th class="n">Exit now</th><th class="n">Gap</th><th class="n hide-sm">Liquidity</th><th class="hide-sm">Pools used</th></tr></thead><tbody>';
+  for(const x of j.tokens){
+    const lvl=x.risk_level.replace(' ','');
+    const sigs=x.signals.map(s=>'<div class="sig">&#9888; '+esc(s)+'</div>').join('');
+    const pools=x.pools_used.map(p=>'<a href="'+esc(p.url)+'" target="_blank" rel="noopener">'+esc(p.dex||'pool')+' '+usd(p.reserve_usd)+'</a>').join('');
+    const ok=x.status==='ok';
+    h+='<tr class="'+(x.status==='suspect'?'suspect':'')+'"><td><span class="pill '+lvl+'">'+esc(x.risk_level)+'</span></td><td><b>'+esc(x.symbol)+'</b><div class="mut">'+esc(x.mint.slice(0,4)+'...'+x.mint.slice(-4))+'</div>'+sigs+(x.error?'<div class="sig">'+esc(x.error)+'</div>':'')+'</td>'+
+      '<td class="n">'+usd(x.quoted_usd)+'</td><td class="n">'+(ok?usd(x.exit_usd):'n/a')+'</td><td class="n">'+(ok?x.exit_gap_pct.toFixed(1)+'%':'n/a')+'</td>'+
+      '<td class="n hide-sm">'+(ok?usd(x.effective_depth_usd):'none')+'</td><td class="pools hide-sm">'+(pools||'<span class="mut">none</span>')+'</td></tr>';
+  }
+  h+='</tbody></table>';
+  const notes=[];if(j.suspect_spam_tokens)notes.push(j.suspect_spam_tokens+' tokens look like spam with spoofed pools (greyed out, excluded from totals)');if(j.skipped_majors.length)notes.push('Skipped majors and stables: '+j.skipped_majors.join(', '));
+  if(j.skipped_not_long_tail.length)notes.push('Skipped '+j.skipped_not_long_tail.length+' deep-liquidity tokens');
+  if(j.unpriced_tokens)notes.push(j.unpriced_tokens+' tokens with no market found (often spam airdrops)');
+  if(j.dust_positions)notes.push(j.dust_positions+' dust positions under $1');
+  if(j.more_not_analysed)notes.push(j.more_not_analysed+' smaller positions not analysed');
+  h+='<p class="mut">'+esc(notes.join(' · '))+'</p>';
+  $('#out').innerHTML=h;
+}
+$('#f').addEventListener('submit',e=>{e.preventDefault();const w=$('#w').value.trim();if(w)run(w);});
+const q=new URLSearchParams(location.search).get('wallet');if(q){$('#w').value=q;run(q);}
+</script></body></html>

@@ -1,0 +1,1013 @@
+{
+  "wallet": "3B9aaazTBRTmC9ZWduXbm6txfAv84PVzcL1WYkfHZ5Lx",
+  "checked_at_utc": "2026-12-12 02:08:44",
+  "token_accounts_with_balance": 41,
+  "skipped_majors": [
+    "USDC"
+  ],
+  "skipped_not_long_tail": [
+    "PUMP"
+  ],
+  "unpriced_tokens": 1,
+  "dust_positions": 10,
+  "analysed": 25,
+  "suspect_spam_tokens": 11,
+  "more_not_analysed": 3,
+  "price_error": "",
+  "totals": {
+    "quoted_usd": 139328.25876451746,
+    "exit_usd": 80133.45134987966,
+    "exit_gap_pct": 42.48585889147196
+  },
+  "assumptions": {
+    "fee": 0.0025,
+    "max_pools": 5,
+    "min_pool_reserve_usd": 500.0,
+    "long_tail_reserve_usd": 5000000.0
+  },
+  "tokens": [
+    {
+      "mint": "71Jvq4Epe2FCJ7JFSF7jLXdNk1Wy4Bhqd9iL6bEFELvg",
+      "symbol": "GOR",
+      "name": "Gorbagana",
+      "amount": 4287644.766033,
+      "price_usd": 0.02902100969,
+      "quoted_usd": 124431.78030232148,
+      "exit_usd": 65857.67785079723,
+      "exit_gap_pct": 47.07326561527261,
+      "price_impact_pct": 46.94061715816801,
+      "total_reserve_usd": 140299.98291008308,
+      "position_share_of_liquidity_pct": 88.68980431884201,
+      "effective_depth_usd": 140299.98291008308,
+      "pools_used": [
+        {
+          "address": "E4qkx57hvi43wtxZkygTKRHs4XCb96i3v1WGNS856uSa",
+          "name": "GOR / SOL",
+          "dex": "meteora",
+          "reserve_usd": 152740.41,
+          "url": "https://www.geckoterminal.com/solana/pools/E4qkx57hvi43wtxZkygTKRHs4XCb96i3v1WGNS856uSa"
+        },
+        {
+          "address": "G86FcAnAV5Ky8iWeewvxBmZSzQxCvbsvbfaHMsBqn2a",
+          "name": "$michi / GOR",
+          "dex": "meteora",
+          "reserve_usd": 123152.38,
+          "url": "https://www.geckoterminal.com/solana/pools/G86FcAnAV5Ky8iWeewvxBmZSzQxCvbsvbfaHMsBqn2a"
+        },
+        {
+          "address": "H66r4cb3LrvEZowN6eJZxMVbjrzxmRzPRT7Z6aMEXunb",
+          "name": "GOR / SOL",
+          "dex": "pumpswap",
+          "reserve_usd": 114778.73,
+          "url": "https://www.geckoterminal.com/solana/pools/H66r4cb3LrvEZowN6eJZxMVbjrzxmRzPRT7Z6aMEXunb"
+        },
+        {
+          "address": "9KED9nU69UnQgu6s6qi9Ch8X3rN5pXmTq4sUYh5AxMwG",
+          "name": "GOR / SOL",
+          "dex": "meteora",
+          "reserve_usd": 88551.4,
+          "url": "https://www.geckoterminal.com/solana/pools/9KED9nU69UnQgu6s6qi9Ch8X3rN5pXmTq4sUYh5AxMwG"
+        },
+        {
+          "address": "CHfpiJVvzvfW1PkJgGNRC55HaoXGY6LSpEaeFUXrQDTe",
+          "name": "YZY / GOR",
+          "dex": "meteora",
+          "reserve_usd": 77594.52,
+          "url": "https://www.geckoterminal.com/solana/pools/CHfpiJVvzvfW1PkJgGNRC55HaoXGY6LSpEaeFUXrQDTe"
+        }
+      ],
+      "signals": [],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0,
+        "reserve_change_since_last_check_pct": 0.017389332240114186
+      },
+      "risk_score": 47.1,
+      "risk_level": "HIGH",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+      "symbol": "PENGUIN",
+      "name": "Nietzschean Penguin",
+      "amount": 13960375.044308,
+      "price_usd": 0.0005576726235,
+      "quoted_usd": 7785.318976003172,
+      "exit_usd": 7330.679872621133,
+      "exit_gap_pct": 5.839697831050739,
+      "price_impact_pct": 5.60370709879774,
+      "total_reserve_usd": 130818.3983098244,
+      "position_share_of_liquidity_pct": 5.951241627010884,
+      "effective_depth_usd": 130818.3983098244,
+      "pools_used": [
+        {
+          "address": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
+          "name": "PENGUIN / SOL",
+          "dex": "pumpswap",
+          "reserve_usd": 127672.22,
+          "url": "https://www.geckoterminal.com/solana/pools/DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS"
+        },
+        {
+          "address": "pLz31c2HKQShPGAmDo4wc15DDTsPh12zFyQY7gmeufq",
+          "name": "PENGUIN / SOL",
+          "dex": "raydium-clmm",
+          "reserve_usd": 97053.99,
+          "url": "https://www.geckoterminal.com/solana/pools/pLz31c2HKQShPGAmDo4wc15DDTsPh12zFyQY7gmeufq"
+        },
+        {
+          "address": "5K4gNpDwp7rGzFDazDTQQRnba4GRUqmrrEkiFf3JyZrH",
+          "name": "WhiteWhale / PENGUIN",
+          "dex": "orca",
+          "reserve_usd": 47556.28,
+          "url": "https://www.geckoterminal.com/solana/pools/5K4gNpDwp7rGzFDazDTQQRnba4GRUqmrrEkiFf3JyZrH"
+        },
+        {
+          "address": "EtGYnmMcV2bL4KF1SUhzLFs6tdk7cBRfjsnN1uuD6w33",
+          "name": "PENGUIN / SOL",
+          "dex": "raydium-clmm",
+          "reserve_usd": 14245.6,
+          "url": "https://www.geckoterminal.com/solana/pools/EtGYnmMcV2bL4KF1SUhzLFs6tdk7cBRfjsnN1uuD6w33"
+        },
+        {
+          "address": "76BCZtJ8dVV4V2rVMWPCbG9zFUUjyCW39vR1R47YFjry",
+          "name": "PENGUIN / USDC",
+          "dex": "orca",
+          "reserve_usd": 9990.16,
+          "url": "https://www.geckoterminal.com/solana/pools/76BCZtJ8dVV4V2rVMWPCbG9zFUUjyCW39vR1R47YFjry"
+        }
+      ],
+      "signals": [],
+      "drain": {
+        "h24_buys": 3764,
+        "h24_sells": 3096,
+        "h24_buyers": 1489,
+        "h24_sellers": 1160,
+        "h24_volume_usd": 540860.816791503,
+        "volume_last_full_day_usd": 516866.13262148935,
+        "avg_daily_volume_prior_usd": 8463.815091123995,
+        "volume_vs_prior_avg": 61.06774865196748,
+        "price_change_window_pct": 144.2265195183254,
+        "window_days": 7,
+        "reserve_change_since_last_check_pct": 0.6100632304659515
+      },
+      "risk_score": 5.8,
+      "risk_level": "MEDIUM",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "38PgzpJYu2HkiYvV8qePFakB8tuobPdGm2FFEn7Dpump",
+      "symbol": "gork",
+      "name": "New XAI gork",
+      "amount": 2509611.166259,
+      "price_usd": 0.002248544143,
+      "quoted_usd": 5642.9714890990745,
+      "exit_usd": 5485.30363750023,
+      "exit_gap_pct": 2.7940572073316794,
+      "price_impact_pct": 2.550433290558097,
+      "total_reserve_usd": 215073.40175519398,
+      "position_share_of_liquidity_pct": 2.6237421471215456,
+      "effective_depth_usd": 215073.40175519398,
+      "pools_used": [
+        {
+          "address": "66toWR4ipNhYvHUp38RWKyqnQJf8RoynrB3bu5iay9Sq",
+          "name": "gork / SOL",
+          "dex": "raydium-clmm",
+          "reserve_usd": 226245.36,
+          "url": "https://www.geckoterminal.com/solana/pools/66toWR4ipNhYvHUp38RWKyqnQJf8RoynrB3bu5iay9Sq"
+        },
+        {
+          "address": "37iWFSqgnTSAfShoBTBzQghwsTtkWAZW3yVzgJWKn6iK",
+          "name": "gork / SOL",
+          "dex": "pumpswap",
+          "reserve_usd": 150526.18,
+          "url": "https://www.geckoterminal.com/solana/pools/37iWFSqgnTSAfShoBTBzQghwsTtkWAZW3yVzgJWKn6iK"
+        },
+        {
+          "address": "AyZQ4rwS8osFmAMnsvuxcTjQnDRQotMqQQVqTxBogFLR",
+          "name": "URMOM / gork",
+          "dex": "meteora",
+          "reserve_usd": 56121.3,
+          "url": "https://www.geckoterminal.com/solana/pools/AyZQ4rwS8osFmAMnsvuxcTjQnDRQotMqQQVqTxBogFLR"
+        },
+        {
+          "address": "DQUNtmfpUf92RYnA44ZiY7ttNKSBjkrb5mfbjPwFSVSQ",
+          "name": "gork / USDC",
+          "dex": "pancakeswap-v3-solana",
+          "reserve_usd": 52503.37,
+          "url": "https://www.geckoterminal.com/solana/pools/DQUNtmfpUf92RYnA44ZiY7ttNKSBjkrb5mfbjPwFSVSQ"
+        },
+        {
+          "address": "EeGhojGCrbo7tSDP8zu7BLzwi6uH1HVaX4N3HLAvyzez",
+          "name": "gork / USDC",
+          "dex": "meteora",
+          "reserve_usd": 49142.15,
+          "url": "https://www.geckoterminal.com/solana/pools/EeGhojGCrbo7tSDP8zu7BLzwi6uH1HVaX4N3HLAvyzez"
+        }
+      ],
+      "signals": [],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0,
+        "reserve_change_since_last_check_pct": 0.07398016112534211
+      },
+      "risk_score": 2.8,
+      "risk_level": "MEDIUM",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "7xNPvc5L2HUXiDBSirLhSAfdYrJSUhqGmtvHUYvmh2yu",
+      "symbol": "X",
+      "name": "X Coin",
+      "amount": 20891.008831,
+      "price_usd": 6.966733413e-05,
+      "quoted_usd": 1.4554208925420578,
+      "exit_usd": 1.4512464586724956,
+      "exit_gap_pct": 0.28681970218739083,
+      "price_impact_pct": 0.03691198214276622,
+      "total_reserve_usd": 3931.640552543185,
+      "position_share_of_liquidity_pct": 0.037018157511897104,
+      "effective_depth_usd": 3931.640552543185,
+      "pools_used": [
+        {
+          "address": "G8XCdijmLFN3joy4ooRrF7MPrJn5C5d1rsFQ3k6vrC53",
+          "name": "X / USDC",
+          "dex": "orca",
+          "reserve_usd": 68105.34,
+          "url": "https://www.geckoterminal.com/solana/pools/G8XCdijmLFN3joy4ooRrF7MPrJn5C5d1rsFQ3k6vrC53"
+        }
+      ],
+      "signals": [
+        "Very thin: only $3,932 total liquidity"
+      ],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0
+      },
+      "risk_score": 10.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "8nAEoXt79oyNhzDxy7Z5BXzGqvwRBUWZmgz37L2aAcMe",
+      "symbol": "BUY",
+      "name": "JUST BUY",
+      "amount": 15823.905384,
+      "price_usd": 9.192084827e-05,
+      "quoted_usd": 1.4545468058415,
+      "exit_usd": 1.4503779147636897,
+      "exit_gap_pct": 0.2866109953332585,
+      "price_impact_pct": 0.03670275221377992,
+      "total_reserve_usd": 3951.6870732629973,
+      "position_share_of_liquidity_pct": 0.036808248701748744,
+      "effective_depth_usd": 3951.6870732629973,
+      "pools_used": [
+        {
+          "address": "2zxxHQ53XcEg57hKNFW3MTeHhQDQx6PbskGS9ShqCYUC",
+          "name": "BUY / USDC",
+          "dex": "orca",
+          "reserve_usd": 100251.13,
+          "url": "https://www.geckoterminal.com/solana/pools/2zxxHQ53XcEg57hKNFW3MTeHhQDQx6PbskGS9ShqCYUC"
+        }
+      ],
+      "signals": [
+        "Very thin: only $3,952 total liquidity"
+      ],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0
+      },
+      "risk_score": 10.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "GoMdbeL7wuEotcoWjiUfjAnBz4sceCWiYqCBb78mC9Eu",
+      "symbol": "Frug",
+      "name": "Frug",
+      "amount": 2343.800058,
+      "price_usd": 0.0005937586542,
+      "quoted_usd": 1.3916515681519617,
+      "exit_usd": 1.3874721692291367,
+      "exit_gap_pct": 0.3003193484971911,
+      "price_impact_pct": 0.050445462152569655,
+      "total_reserve_usd": 5500.8772,
+      "position_share_of_liquidity_pct": 0.050597415982605025,
+      "effective_depth_usd": 2750.44,
+      "pools_used": [
+        {
+          "address": "GhNCRviW7AktKcZR7xmHijYf4Ckpeu5FzSEeXfNsqHLd",
+          "name": "Frug / USDC",
+          "dex": "orca",
+          "reserve_usd": 5500.88,
+          "url": "https://www.geckoterminal.com/solana/pools/GhNCRviW7AktKcZR7xmHijYf4Ckpeu5FzSEeXfNsqHLd"
+        }
+      ],
+      "signals": [
+        "Very thin: only $5,501 total liquidity"
+      ],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0
+      },
+      "risk_score": 10.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "75cbSHDVnKdEnj7h7JxGpje35RS4UsoserX5pPKDwLjZ",
+      "symbol": "happyseb",
+      "name": "happyseb",
+      "amount": 7445.441459,
+      "price_usd": 0.0001804266965,
+      "quoted_usd": 1.3433564064315102,
+      "exit_usd": 1.339462730138739,
+      "exit_gap_pct": 0.2898468547981592,
+      "price_impact_pct": 0.039946721602146296,
+      "total_reserve_usd": 3353.1230509458655,
+      "position_share_of_liquidity_pct": 0.04006284249104934,
+      "effective_depth_usd": 3353.1230509458655,
+      "pools_used": [
+        {
+          "address": "9Mzty8KDbnV8PtFUferqTs5fKhRbT7gq47nw2NZqQueY",
+          "name": "happyseb / USDC",
+          "dex": "orca",
+          "reserve_usd": 9191.8,
+          "url": "https://www.geckoterminal.com/solana/pools/9Mzty8KDbnV8PtFUferqTs5fKhRbT7gq47nw2NZqQueY"
+        }
+      ],
+      "signals": [
+        "Very thin: only $3,353 total liquidity"
+      ],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0
+      },
+      "risk_score": 10.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "G9AqFwfd58e5iem6tPke99NKxuNaFV6KKrWpzGwNefcQ",
+      "symbol": "Normie",
+      "name": "NormieCoin",
+      "amount": 12815.570817,
+      "price_usd": 0.0001000162833,
+      "quoted_usd": 1.2817657614842843,
+      "exit_usd": 1.278152887841383,
+      "exit_gap_pct": 0.2818669176119615,
+      "price_impact_pct": 0.03194678457340086,
+      "total_reserve_usd": 4000.881168196135,
+      "position_share_of_liquidity_pct": 0.03203708652167218,
+      "effective_depth_usd": 4000.881168196135,
+      "pools_used": [
+        {
+          "address": "7zLq3NFAJS8yyrpwwm5vhSLBg4BBxZB2WhAP9vMtn2gD",
+          "name": "Normie / USDC",
+          "dex": "orca",
+          "reserve_usd": 100852.08,
+          "url": "https://www.geckoterminal.com/solana/pools/7zLq3NFAJS8yyrpwwm5vhSLBg4BBxZB2WhAP9vMtn2gD"
+        }
+      ],
+      "signals": [
+        "Very thin: only $4,001 total liquidity"
+      ],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0
+      },
+      "risk_score": 10.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "8BeAmRQwZcPtdcjLbHjmvCrNdFMNn9vdxtqUBMrVPW2X",
+      "symbol": "bob",
+      "name": "bob",
+      "amount": 4023.466784,
+      "price_usd": 0.0002964668515,
+      "quoted_usd": 1.1928245295673108,
+      "exit_usd": 1.1897242325938027,
+      "exit_gap_pct": 0.2599122416297672,
+      "price_impact_pct": 0.0099370843406,
+      "total_reserve_usd": 11972.568530317689,
+      "position_share_of_liquidity_pct": 0.009962979343544918,
+      "effective_depth_usd": 11972.568530317689,
+      "pools_used": [
+        {
+          "address": "D58Qaq16Xh1eydMezEFRmpbvni99m4TXiWCVnjsL34Pe",
+          "name": "bob / USDC",
+          "dex": "orca",
+          "reserve_usd": 149388.24,
+          "url": "https://www.geckoterminal.com/solana/pools/D58Qaq16Xh1eydMezEFRmpbvni99m4TXiWCVnjsL34Pe"
+        }
+      ],
+      "signals": [
+        "Volume drying up: last day $15.51 vs $3,028/day before"
+      ],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 11,
+        "h24_buyers": 0,
+        "h24_sellers": 11,
+        "h24_volume_usd": 13.119206671,
+        "volume_last_full_day_usd": 15.50645091907075,
+        "avg_daily_volume_prior_usd": 3027.9594152144423,
+        "volume_vs_prior_avg": 0.005121089417895177,
+        "price_change_window_pct": 0.24311740009299587,
+        "window_days": 1,
+        "reserve_change_since_last_check_pct": 0.0
+      },
+      "risk_score": 10.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "ek4Lccjzbznp9uxjLFnwtipRqnGWPE84KWxAsnwkHLC",
+      "symbol": "Pistacio",
+      "name": "Pistacio",
+      "amount": 111.355367,
+      "price_usd": 0.0103895175,
+      "quoted_usd": 1.1569285341654225,
+      "exit_usd": 1.1536492530504596,
+      "exit_gap_pct": 0.2834471635993041,
+      "price_impact_pct": 0.03353099107700658,
+      "total_reserve_usd": 3440.5462409417387,
+      "position_share_of_liquidity_pct": 0.033626303881582206,
+      "effective_depth_usd": 3440.5462409417387,
+      "pools_used": [
+        {
+          "address": "ESmLN7s5SKzjk3nt96BvD2jZqwJkHEwBJPQoQ3nBNA65",
+          "name": "Pistacio / USDC",
+          "dex": "orca",
+          "reserve_usd": 9118.12,
+          "url": "https://www.geckoterminal.com/solana/pools/ESmLN7s5SKzjk3nt96BvD2jZqwJkHEwBJPQoQ3nBNA65"
+        }
+      ],
+      "signals": [
+        "Very thin: only $3,441 total liquidity"
+      ],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0
+      },
+      "risk_score": 10.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "5mbK36SZ7J19An8jFochhQS4of8g6BwUjbeCSxBSoWdp",
+      "symbol": "$michi",
+      "name": "michi",
+      "amount": 4328952.15179,
+      "price_usd": 0.0003362115887,
+      "quoted_usd": 1455.4438803595992,
+      "exit_usd": 1447.0812843679978,
+      "exit_gap_pct": 0.5745735788545314,
+      "price_impact_pct": 0.3253870464707321,
+      "total_reserve_usd": 675281.479490766,
+      "position_share_of_liquidity_pct": 0.32726743870572916,
+      "effective_depth_usd": 444726.15,
+      "pools_used": [
+        {
+          "address": "GH8Ers4yzKR3UKDvgVu8cqJfGzU4cU62mTeg9bcJ7ug6",
+          "name": "$michi / SOL",
+          "dex": "raydium",
+          "reserve_usd": 203516.26,
+          "url": "https://www.geckoterminal.com/solana/pools/GH8Ers4yzKR3UKDvgVu8cqJfGzU4cU62mTeg9bcJ7ug6"
+        },
+        {
+          "address": "EYLViiswUStLSeZ4NTWB7BUeuX5MCxJchYZGRYg3ekVw",
+          "name": "$michi / MEW",
+          "dex": "meteora",
+          "reserve_usd": 177192.87,
+          "url": "https://www.geckoterminal.com/solana/pools/EYLViiswUStLSeZ4NTWB7BUeuX5MCxJchYZGRYg3ekVw"
+        },
+        {
+          "address": "CV3TkSMgiy1vbJudYGV7VorEmpfSVAgF9KyDwfCPFdHs",
+          "name": "MUMU / $michi",
+          "dex": "meteora",
+          "reserve_usd": 172906.18,
+          "url": "https://www.geckoterminal.com/solana/pools/CV3TkSMgiy1vbJudYGV7VorEmpfSVAgF9KyDwfCPFdHs"
+        },
+        {
+          "address": "2ECAVs4Cpa9nf76YFHfwZEpEtiR84WevWVJx8w3EWBDu",
+          "name": "$michi / MEW",
+          "dex": "meteora",
+          "reserve_usd": 172720.41,
+          "url": "https://www.geckoterminal.com/solana/pools/2ECAVs4Cpa9nf76YFHfwZEpEtiR84WevWVJx8w3EWBDu"
+        },
+        {
+          "address": "GmoxkfNTRLUCVVeNcGgkkN8sHqy93A3yC2LEAWMHTmae",
+          "name": "MOTHER / $michi",
+          "dex": "meteora",
+          "reserve_usd": 163116.58,
+          "url": "https://www.geckoterminal.com/solana/pools/GmoxkfNTRLUCVVeNcGgkkN8sHqy93A3yC2LEAWMHTmae"
+        }
+      ],
+      "signals": [],
+      "drain": {
+        "h24_buys": 23,
+        "h24_sells": 33,
+        "h24_buyers": 16,
+        "h24_sellers": 19,
+        "h24_volume_usd": 2806.8520950684,
+        "volume_last_full_day_usd": 897.2101536325733,
+        "avg_daily_volume_prior_usd": 164.34884458208802,
+        "volume_vs_prior_avg": 5.459181388917157,
+        "price_change_window_pct": 10.345394177459966,
+        "window_days": 7,
+        "reserve_change_since_last_check_pct": 0.0006509666331755426
+      },
+      "risk_score": 0.6,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "4ApgUAhDHubmfjFAibmeEwZnuuzQXPAQexFUpp3L5Lop",
+      "symbol": "P=NIS",
+      "name": "p=nis",
+      "amount": 1740.243575,
+      "price_usd": 0.0006824057636,
+      "quoted_usd": 1.1875522456478689,
+      "exit_usd": 1.1844662157394343,
+      "exit_gap_pct": 0.2598647697180656,
+      "price_impact_pct": 0.009889493451715834,
+      "total_reserve_usd": 11977.016027387415,
+      "position_share_of_liquidity_pct": 0.009915259718550394,
+      "effective_depth_usd": 11977.016027387415,
+      "pools_used": [
+        {
+          "address": "HdnR7j5dteQmP5H1Y7pFHMHF2RDEavibsS7mGF8jBW9i",
+          "name": "P=NIS / USDC",
+          "dex": "orca",
+          "reserve_usd": 359771.37,
+          "url": "https://www.geckoterminal.com/solana/pools/HdnR7j5dteQmP5H1Y7pFHMHF2RDEavibsS7mGF8jBW9i"
+        }
+      ],
+      "signals": [],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0,
+        "reserve_change_since_last_check_pct": 0.0
+      },
+      "risk_score": 0.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "13ds6gMkH6zMrmvokhZ4CzuxseqqPgcP6c2VVRL9qx8e",
+      "symbol": "QEPE",
+      "name": "Quantum Pepe",
+      "amount": 1395.418732,
+      "price_usd": 0.0008479484893,
+      "quoted_usd": 1.1832432057403217,
+      "exit_usd": 1.1801679538694554,
+      "exit_gap_pct": 0.2599002348753987,
+      "price_impact_pct": 0.009925047494119783,
+      "total_reserve_usd": 11890.804095080255,
+      "position_share_of_liquidity_pct": 0.009950909932406347,
+      "effective_depth_usd": 11890.804095080255,
+      "pools_used": [
+        {
+          "address": "5h2U7utndktWiYbbGZCTR1pczX9Cpzp641BTj5fidgwb",
+          "name": "QEPE / USDC",
+          "dex": "orca",
+          "reserve_usd": 404430.4,
+          "url": "https://www.geckoterminal.com/solana/pools/5h2U7utndktWiYbbGZCTR1pczX9Cpzp641BTj5fidgwb"
+        }
+      ],
+      "signals": [],
+      "drain": {
+        "h24_buys": 0,
+        "h24_sells": 0,
+        "h24_buyers": 0,
+        "h24_sellers": 0,
+        "h24_volume_usd": 0.0,
+        "reserve_change_since_last_check_pct": 0.0
+      },
+      "risk_score": 0.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "FoioRByMuc4AF9AeLt32ypdoMdT76FmbR6ekCsQmNV9k",
+      "symbol": "MOONCAT",
+      "name": "MOONCAT",
+      "amount": 1983.487918,
+      "price_usd": 0.000552978808,
+      "quoted_usd": 1.0968267845780417,
+      "exit_usd": 1.0939847771606324,
+      "exit_gap_pct": 0.2591117811280186,
+      "price_impact_pct": 0.009134617672234288,
+      "total_reserve_usd": 11976.251403339229,
+      "position_share_of_liquidity_pct": 0.00915834803093916,
+      "effective_depth_usd": 11976.251403339229,
+      "pools_used": [
+        {
+          "address": "7VPF5mtf5SYQ2MWUTBr8cGkP6VwZtA4zkdc75kZnVdc5",
+          "name": "MOONCAT / USDC",
+          "dex": "orca",
+          "reserve_usd": 272422.2,
+          "url": "https://www.geckoterminal.com/solana/pools/7VPF5mtf5SYQ2MWUTBr8cGkP6VwZtA4zkdc75kZnVdc5"
+        }
+      ],
+      "signals": [],
+      "drain": {
+        "h24_buys": 118,
+        "h24_sells": 32,
+        "h24_buyers": 107,
+        "h24_sellers": 21,
+        "h24_volume_usd": 3122.7658085428,
+        "price_change_window_pct": 0.12762547932816393,
+        "window_days": 1,
+        "reserve_change_since_last_check_pct": 0.29142150069170203
+      },
+      "risk_score": 0.3,
+      "risk_level": "LOW",
+      "status": "ok",
+      "error": ""
+    },
+    {
+      "mint": "EV6BbEw8meCS12HkMrFqEjsGCrtiJJUm6LZF5BY5Vh8K",
+      "symbol": "Doge2",
+      "name": "Caesar",
+      "amount": 81356518.925452,
+      "price_usd": 0.0003209009789,
+      "quoted_usd": 26107.38656307392,
+      "exit_usd": 1.2322635357713239,
+      "exit_gap_pct": 99.99528001957303,
+      "price_impact_pct": 99.99526819004817,
+      "total_reserve_usd": 1.2323218468991144,
+      "position_share_of_liquidity_pct": 2118552.602858402,
+      "effective_depth_usd": 1.2323218468991144,
+      "pools_used": [
+        {
+          "address": "AMn5ZzLT3BhdcAcAhYc9e3q9WLvnbd2VF6vstTybJyeo",
+          "name": "Doge2 / USDC",
+          "dex": "orca",
+          "reserve_usd": 13196472.61,
+          "url": "https://www.geckoterminal.com/solana/pools/AMn5ZzLT3BhdcAcAhYc9e3q9WLvnbd2VF6vstTybJyeo"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $13,196,473 but only $1.23 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "4o4HATd5csbspphhtRft3iYzjuNZiYDq4SE552Yi7R22",
+      "symbol": "Intismeran",
+      "name": "The Cancer Vaccine",
+      "amount": 14386593.658173,
+      "price_usd": 0.001808988162,
+      "quoted_usd": 26025.177619139235,
+      "exit_usd": 0.9603671109154702,
+      "exit_gap_pct": 99.99630985376942,
+      "price_impact_pct": 99.99630060528261,
+      "total_reserve_usd": 0.96040264,
+      "position_share_of_liquidity_pct": 2709819.458549097,
+      "effective_depth_usd": 0.96040264,
+      "pools_used": [
+        {
+          "address": "91zL3bZoc9AakZHPi4FCsuQfdu5HpKZ5ECsSXtfqwPXm",
+          "name": "Intismeran / USDC",
+          "dex": "orca",
+          "reserve_usd": 7455253.7,
+          "url": "https://www.geckoterminal.com/solana/pools/91zL3bZoc9AakZHPi4FCsuQfdu5HpKZ5ECsSXtfqwPXm"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $7,455,254 but only $0.96 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "DtdShBX8ZesNfJ8JUPhUfcYvvdQd3eHZXBHsLxZmEBQg",
+      "symbol": "Truth Coin",
+      "name": "Truth Coin",
+      "amount": 3771.857916,
+      "price_usd": 0.0004022924727,
+      "quoted_usd": 1.517390047700709,
+      "exit_usd": 1.5130213702756392,
+      "exit_gap_pct": 0.2879073466765858,
+      "price_impact_pct": 0.038002352557998956,
+      "total_reserve_usd": 3981.3886994666327,
+      "position_share_of_liquidity_pct": 0.038112080036395,
+      "effective_depth_usd": 3981.3886994666327,
+      "pools_used": [
+        {
+          "address": "B8XrD27JMhr7qFTpSqRPKHDQpZaZtP8aUF9AvvDRY4Gn",
+          "name": "Truth Coin / USDC",
+          "dex": "orca",
+          "reserve_usd": 406129.46,
+          "url": "https://www.geckoterminal.com/solana/pools/B8XrD27JMhr7qFTpSqRPKHDQpZaZtP8aUF9AvvDRY4Gn"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $406,129 but only $3,981 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "3g7P1aMZBga9jR61wFbEGDEz7e54yqXtjNFUKCAmXGb9",
+      "symbol": "OTC",
+      "name": "OTC",
+      "amount": 236.809862,
+      "price_usd": 0.005935062207,
+      "quoted_usd": 1.4054812622010855,
+      "exit_usd": 1.4015067957795346,
+      "exit_gap_pct": 0.282783309065715,
+      "price_impact_pct": 0.03286547274759778,
+      "total_reserve_usd": 4264.374368027231,
+      "position_share_of_liquidity_pct": 0.03295867437762703,
+      "effective_depth_usd": 4264.374368027231,
+      "pools_used": [
+        {
+          "address": "9KH6VuA8t2ccgDrZVNPFSENUPvhgRq9FU9zv9kr9N8Vv",
+          "name": "OTC / USDC",
+          "dex": "orca",
+          "reserve_usd": 5926220.7,
+          "url": "https://www.geckoterminal.com/solana/pools/9KH6VuA8t2ccgDrZVNPFSENUPvhgRq9FU9zv9kr9N8Vv"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $5,926,221 but only $4,264 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "5ZS4ZuDE6N9UK5x6qxrQYcLDzDJtksWhLfdMx3i9uiop",
+      "symbol": "CITRINI",
+      "name": "Citrini",
+      "amount": 1689.380854,
+      "price_usd": 0.0008127686135,
+      "quoted_usd": 1.3730757343790259,
+      "exit_usd": 1.3691675931537137,
+      "exit_gap_pct": 0.2846267782220746,
+      "price_impact_pct": 0.03471356212740259,
+      "total_reserve_usd": 3944.1863906928306,
+      "position_share_of_liquidity_pct": 0.03481264824652045,
+      "effective_depth_usd": 3944.1863906928306,
+      "pools_used": [
+        {
+          "address": "7UEHCZ4XZMMkGisYwCcdEFZXidaoqQf7YoqfKSJfcRL5",
+          "name": "CITRINI / USDC",
+          "dex": "orca",
+          "reserve_usd": 796281.75,
+          "url": "https://www.geckoterminal.com/solana/pools/7UEHCZ4XZMMkGisYwCcdEFZXidaoqQf7YoqfKSJfcRL5"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $796,282 but only $3,944 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "EqnwsJfjnVHLUfzZowxxnhDbPJyufd4bP3Rv9KXQ4QKd",
+      "symbol": "CVXV666",
+      "name": "CVXV666 Capital",
+      "amount": 445.201173,
+      "price_usd": 0.002968453419,
+      "quoted_usd": 1.3215589441346605,
+      "exit_usd": 1.3178166155433442,
+      "exit_gap_pct": 0.28317530655181944,
+      "price_impact_pct": 0.03325845268353978,
+      "total_reserve_usd": 3962.350949043266,
+      "position_share_of_liquidity_pct": 0.03335289985996215,
+      "effective_depth_usd": 3962.350949043266,
+      "pools_used": [
+        {
+          "address": "6F5DxXehH99TF9dYBv63XucHzA3rKLEzJrBZegVdhH81",
+          "name": "CVXV666 / USDC",
+          "dex": "orca",
+          "reserve_usd": 2894348.68,
+          "url": "https://www.geckoterminal.com/solana/pools/6F5DxXehH99TF9dYBv63XucHzA3rKLEzJrBZegVdhH81"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $2,894,349 but only $3,962 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "2Dsjt6CAmcLPaNhnUnmoEnZe7V5vGuAybrDHPsXbWbXa",
+      "symbol": "BATON",
+      "name": "BATON",
+      "amount": 826.118349,
+      "price_usd": 0.001564884974,
+      "quoted_usd": 1.292780191095788,
+      "exit_usd": 1.289140508083673,
+      "exit_gap_pct": 0.2815392003361228,
+      "price_impact_pct": 0.031618245950990435,
+      "total_reserve_usd": 4077.2043777567333,
+      "position_share_of_liquidity_pct": 0.031707515035267184,
+      "effective_depth_usd": 4077.2043777567333,
+      "pools_used": [
+        {
+          "address": "GTc6VzSPZpi4uFWpVRPDdEQao8LaUr3A476wYUQtPv9m",
+          "name": "BATON / USDC",
+          "dex": "orca",
+          "reserve_usd": 1533451.2,
+          "url": "https://www.geckoterminal.com/solana/pools/GTc6VzSPZpi4uFWpVRPDdEQao8LaUr3A476wYUQtPv9m"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $1,533,451 but only $4,077 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "BG3sJp8puEDmZ2rGezX6An7g7yhDQjuQtp2qfLPN4sVA",
+      "symbol": "Polycat",
+      "name": "LowPoly Cat",
+      "amount": 2896.140659,
+      "price_usd": 0.0004359738576,
+      "quoted_usd": 1.2626416152564361,
+      "exit_usd": 1.2590851387848367,
+      "exit_gap_pct": 0.281669511651339,
+      "price_impact_pct": 0.03174888386103706,
+      "total_reserve_usd": 3965.761896688324,
+      "position_share_of_liquidity_pct": 0.03183856338704616,
+      "effective_depth_usd": 3965.761896688324,
+      "pools_used": [
+        {
+          "address": "AVvEeg9zihy8QnVtyWGLTRmQL6W3u4BLn3k7mLbwYuFt",
+          "name": "Polycat / USDC",
+          "dex": "orca",
+          "reserve_usd": 433200.18,
+          "url": "https://www.geckoterminal.com/solana/pools/AVvEeg9zihy8QnVtyWGLTRmQL6W3u4BLn3k7mLbwYuFt"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $433,200 but only $3,966 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "2rEQxAS9sF1BNori8YrCEWkMSqoHxWvsZvbusTFKzToQ",
+      "symbol": "BATON",
+      "name": "BATON",
+      "amount": 577.292498,
+      "price_usd": 0.00204096585,
+      "quoted_usd": 1.1782342738791933,
+      "exit_usd": 1.1749419842222995,
+      "exit_gap_pct": 0.2794257245678611,
+      "price_impact_pct": 0.029499473251016962,
+      "total_reserve_usd": 3982.9253025112725,
+      "position_share_of_liquidity_pct": 0.029582133341448942,
+      "effective_depth_usd": 3982.9253025112725,
+      "pools_used": [
+        {
+          "address": "6uvh5bwovNsceF3LDS8u6QLa1ckUtyWN5hEussaEzoTU",
+          "name": "BATON / USDC",
+          "dex": "orca",
+          "reserve_usd": 1987992.78,
+          "url": "https://www.geckoterminal.com/solana/pools/6uvh5bwovNsceF3LDS8u6QLa1ckUtyWN5hEussaEzoTU"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $1,987,993 but only $3,983 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "kz2ftzQP2x9sLs7fKbmUmJzUv82RDzHKVfb3BYC3zz6",
+      "symbol": "OTC",
+      "name": "OTC",
+      "amount": 387.001026,
+      "price_usd": 0.002848068297,
+      "quoted_usd": 1.1022053530570728,
+      "exit_usd": 1.099166618020723,
+      "exit_gap_pct": 0.27569590620492024,
+      "price_impact_pct": 0.025760306972370854,
+      "total_reserve_usd": 4266.900309843477,
+      "position_share_of_liquidity_pct": 0.025831523424963847,
+      "effective_depth_usd": 4266.900309843477,
+      "pools_used": [
+        {
+          "address": "aR2T8HcvQrNFy7UBQWVA5y7eDCYA8mjXgK31i4oTUGY",
+          "name": "OTC / USDC",
+          "dex": "orca",
+          "reserve_usd": 2853737.06,
+          "url": "https://www.geckoterminal.com/solana/pools/aR2T8HcvQrNFy7UBQWVA5y7eDCYA8mjXgK31i4oTUGY"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $2,853,737 but only $4,267 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    },
+    {
+      "mint": "HHZDveBGmx8oyGMn2EjMq4C7Njw5d9arZ5MnveypMsfi",
+      "symbol": "MONK",
+      "name": "MONK",
+      "amount": 3872.827809,
+      "price_usd": 0.0002825796446,
+      "quoted_usd": 1.0943823058642166,
+      "exit_usd": 1.091370594522666,
+      "exit_gap_pct": 0.27519737165088154,
+      "price_impact_pct": 0.02526052295830016,
+      "total_reserve_usd": 4320.4592253465635,
+      "position_share_of_liquidity_pct": 0.025330231088488777,
+      "effective_depth_usd": 4320.4592253465635,
+      "pools_used": [
+        {
+          "address": "DwDu7TNgP2tQoRKBXxzcw3fpYmRhVqso1wAFBfnDHnUC",
+          "name": "MONK / USDC",
+          "dex": "orca",
+          "reserve_usd": 282917.37,
+          "url": "https://www.geckoterminal.com/solana/pools/DwDu7TNgP2tQoRKBXxzcw3fpYmRhVqso1wAFBfnDHnUC"
+        }
+      ],
+      "signals": [
+        "Pool data looks spoofed: pools report $282,917 but only $4,320 of this token is in them. Likely spam; treat as unsellable"
+      ],
+      "drain": {},
+      "risk_score": 0.0,
+      "risk_level": "SUSPECT",
+      "status": "suspect",
+      "error": ""
+    }
+  ],
+  "attribution": "On-chain data provided by GeckoTerminal, powered by CoinGecko API. Wallet balances from Solana mainnet RPC."
+}

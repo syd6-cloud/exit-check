@@ -1,0 +1,57 @@
+EXIT CHECK  wallet 3B9aaazTBRTmC9ZWduXbm6txfAv84PVzcL1WYkfHZ5Lx
+checked 2026-12-12 02:08:44 UTC | 41 tokens held | 25 long-tail positions analysed
+Quoted value $139,328 | Realistic exit $80,133 | Exit gap 42.5%
+----------------------------------------------------------------------------------------------------
+RISK     TOKEN              QUOTED     EXIT NOW     GAP    LIQUIDITY  POOLS
+HIGH     GOR              $124,432      $65,858   47.1%     $140,300  meteora $152,740, meteora $123,152, pumpswap $114,779 +2
+MEDIUM   PENGUIN            $7,785       $7,331    5.8%     $130,818  pumpswap $127,672, raydium-clmm $97,054, orca $47,556 +2
+MEDIUM   gork               $5,643       $5,485    2.8%     $215,073  raydium-clmm $226,245, pumpswap $150,526, meteora $56,121 +2
+LOW      X                   $1.46        $1.45    0.3%       $3,932  orca $68,105
+         ! Very thin: only $3,932 total liquidity
+LOW      BUY                 $1.45        $1.45    0.3%       $3,952  orca $100,251
+         ! Very thin: only $3,952 total liquidity
+LOW      Frug                $1.39        $1.39    0.3%       $5,501  orca $5,501
+         ! Very thin: only $5,501 total liquidity
+LOW      happyseb            $1.34        $1.34    0.3%       $3,353  orca $9,192
+         ! Very thin: only $3,353 total liquidity
+LOW      Normie              $1.28        $1.28    0.3%       $4,001  orca $100,852
+         ! Very thin: only $4,001 total liquidity
+LOW      bob                 $1.19        $1.19    0.3%      $11,973  orca $149,388
+         ! Volume drying up: last day $15.51 vs $3,028/day before
+LOW      Pistacio            $1.16        $1.15    0.3%       $3,441  orca $9,118
+         ! Very thin: only $3,441 total liquidity
+LOW      $michi             $1,455       $1,447    0.6%     $675,281  raydium $203,516, meteora $177,193, meteora $172,906 +2
+LOW      P=NIS               $1.19        $1.18    0.3%      $11,977  orca $359,771
+LOW      QEPE                $1.18        $1.18    0.3%      $11,891  orca $404,430
+LOW      MOONCAT             $1.10        $1.09    0.3%      $11,976  orca $272,422
+SUSPECT  Doge2             $26,107           ~0     n/a        $1.23  excluded from totals
+         ! Pool data looks spoofed: pools report $13,196,473 but only $1.23 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  Intismeran        $26,025           ~0     n/a        $0.96  excluded from totals
+         ! Pool data looks spoofed: pools report $7,455,254 but only $0.96 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  Truth Coin          $1.52           ~0     n/a       $3,981  excluded from totals
+         ! Pool data looks spoofed: pools report $406,129 but only $3,981 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  OTC                 $1.41           ~0     n/a       $4,264  excluded from totals
+         ! Pool data looks spoofed: pools report $5,926,221 but only $4,264 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  CITRINI             $1.37           ~0     n/a       $3,944  excluded from totals
+         ! Pool data looks spoofed: pools report $796,282 but only $3,944 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  CVXV666             $1.32           ~0     n/a       $3,962  excluded from totals
+         ! Pool data looks spoofed: pools report $2,894,349 but only $3,962 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  BATON               $1.29           ~0     n/a       $4,077  excluded from totals
+         ! Pool data looks spoofed: pools report $1,533,451 but only $4,077 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  Polycat             $1.26           ~0     n/a       $3,966  excluded from totals
+         ! Pool data looks spoofed: pools report $433,200 but only $3,966 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  BATON               $1.18           ~0     n/a       $3,983  excluded from totals
+         ! Pool data looks spoofed: pools report $1,987,993 but only $3,983 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  OTC                 $1.10           ~0     n/a       $4,267  excluded from totals
+         ! Pool data looks spoofed: pools report $2,853,737 but only $4,267 of this token is in them. Likely spam; treat as unsellable
+SUSPECT  MONK                $1.09           ~0     n/a       $4,320  excluded from totals
+         ! Pool data looks spoofed: pools report $282,917 but only $4,320 of this token is in them. Likely spam; treat as unsellable
+----------------------------------------------------------------------------------------------------
+note: 11 tokens look like spam with spoofed pools (shown as SUSPECT, excluded from totals)
+note: skipped majors/stables: USDC
+note: skipped 1 deep-liquidity tokens
+note: 1 tokens with no market found (no price and no pool above the minimum, often spam airdrops)
+note: 10 dust positions under $1
+note: 3 smaller positions not analysed (raise --max)
+method: constant-product estimate across the 5 deepest pools (>= $500), fee 0.25%. Estimate, not a quote.
+On-chain data provided by GeckoTerminal, powered by CoinGecko API. Wallet balances from Solana mainnet RPC.

@@ -1,0 +1,8 @@
+fresh random wallet (no token accounts): 0 tokens, 0 analysed, totals {'quoted_usd': 0, 'exit_usd': 0, 'exit_gap_pct': 0.0}
+held tokens with no price: 21
+  no-price token GoMdbe... status ok risk LOW ['Very thin: only $5,501 total liquidity']
+  no-price token 14eHGT... status ok risk LOW ['Very thin: only $4,789 total liquidity']
+  no-price token DoLL2A... status no_pools risk NO EXIT ['No pool with real liquidity found: there may be no way to sell']
+invalid address: That does not look like a Solana wallet address.
+bad key, single token: error UNKNOWN CoinGecko API HTTP 401 (API key missing, invalid or expired)
+bad key, whole wallet: price_error = CoinGecko API HTTP 401 (API key missing, invalid or expired) | analysed 0
